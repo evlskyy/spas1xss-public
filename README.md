@@ -7,7 +7,7 @@
   <img src="assets/spas1xss-hero.svg" alt="spas1XSS⁵" width="1000">
 </p>
 
-<h1 align="center">spas1XSS⁵</h1>
+<h1 align="center">iamskyXSS⁵ 🖤️</h1>
 
 <p align="center"><em>Public-safe clone · Blind XSS collector</em></p>
 
@@ -15,7 +15,7 @@
 
 > **Status:** Public-safe template spas1XSS⁵. Untuk pengujian pada domain/akun milik sendiri atau dengan izin tertulis. Data tidak ikut repo; akun dibuat di server.
 
-<p align="center"><em>"Blind XSS? Ini tempat laporannya."</em></p>
+<p align="center"><em>"inspired by:ezXSS https://github.com/ssl/ezxss."</em></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/PHP-8.1%2B-blue" alt="PHP 8.1+">
@@ -225,5 +225,6 @@ Buka `http://localhost:8080/login.php` (atau domain Anda). Data tersimpan di vol
 - `bin/`, `lib/`, dan `config.php` ditolak akses web (`.htaccess`/Nginx). `bin/init.php` hanya CLI.
 - Pemakaian sah: hanya target milik/izin. Tidak ada fitur kredensial/session. Risiko penyalahgunaan ada pada pengguna.
 - Lisensi MIT; lihat `LICENSE.en.md` (utama) dan `LICENSE.id.md`.
+--------------------------------------------------------------------------------------------------------------------------------------------
 
-iamsky made with 🖤️
+©copyright2026 iamskyXSS⁵ made with 🖤️
