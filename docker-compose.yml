@@ -1,0 +1,13 @@
+services:
+  spas1xss:
+    build: .
+    ports:
+      - "8080:80"
+    environment:
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:-}
+      TELEGRAM_CHAT_ID: ${TELEGRAM_CHAT_ID:-}
+    volumes:
+      - spas1xss-data:/var/www/spas1xss-data
+
+volumes:
+  spas1xss-data:

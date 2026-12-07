@@ -1,0 +1,6 @@
+# data & secret
+spas1xss-data/
+.env
+*.log
+*.tmp
+.DS_Store
