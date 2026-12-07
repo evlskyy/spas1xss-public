@@ -1,6 +1,30 @@
-# spas1XSS⁵ clone (public-safe)
+<p align="left">
+  <img src="https://img.shields.io/badge/LANGUAGE-ID-red" alt="Indonesian">
+  <img src="https://img.shields.io/badge/LICENSE-MIT-blue" alt="MIT">
+</p>
 
-Blind XSS collector untuk pengujian yang diizinkan. Ini clone spas1XSS⁵, bukan ezXSS asli.
+<p align="center">
+  <img src="assets/spas1xss-hero.svg" alt="spas1XSS⁵" width="1000">
+</p>
+
+<h1 align="center">spas1XSS⁵</h1>
+
+<p align="center"><em>Public-safe clone · Blind XSS collector</em></p>
+
+<hr>
+
+> **Status:** Public-safe template spas1XSS⁵. Untuk pengujian pada domain/akun milik sendiri atau dengan izin tertulis. Data tidak ikut repo; akun dibuat di server.
+
+<p align="center"><em>"Blind XSS? Ini tempat laporannya."</em></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-8.1%2B-blue" alt="PHP 8.1+">
+  <img src="https://img.shields.io/badge/TELEGRAM-ALERTS-blue" alt="Telegram alerts">
+  <img src="https://img.shields.io/badge/DOCKER-ready-blue" alt="Docker">
+  <img src="https://img.shields.io/badge/2FA-TOTP-blue" alt="2FA TOTP">
+</p>
+
+## Catatan legal
 
 > **LEGAL & ETHICAL — BACA INI**
 > - Hanya gunakan pada domain/akun/halaman yang **milik Anda sendiri** atau yang Anda punya **izin tertulis** untuk menguji.
