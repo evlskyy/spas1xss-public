@@ -225,3 +225,5 @@ Buka `http://localhost:8080/login.php` (atau domain Anda). Data tersimpan di vol
 - `bin/`, `lib/`, dan `config.php` ditolak akses web (`.htaccess`/Nginx). `bin/init.php` hanya CLI.
 - Pemakaian sah: hanya target milik/izin. Tidak ada fitur kredensial/session. Risiko penyalahgunaan ada pada pengguna.
 - Lisensi MIT; lihat `LICENSE.en.md` (utama) dan `LICENSE.id.md`.
+
+iamsky made with 🖤️
