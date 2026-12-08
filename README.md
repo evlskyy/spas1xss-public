@@ -13,7 +13,7 @@
 
 <hr>
 
-> **Status:** Public-safe template spas1XSS⁵. Untuk pengujian pada domain/akun milik sendiri atau dengan izin tertulis. Data tidak ikut repo; akun dibuat di server.
+> **Status:** Public-safe spas1XSS⁵. Untuk pengujian pada domain/akun milik sendiri atau dengan izin tertulis. Data tidak ikut repo; akun dibuat di server.
 
 <p align="center"><em>"inspired by:ezXSS https://github.com/ssl/ezxss."</em></p>
 
